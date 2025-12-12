@@ -69,9 +69,8 @@ Key Features
 * Multi-container workflow with shared host volume for data passing.
 * Fully automated with a single run.sh script.
 
-Project Structure
+### **Project Structure**
 ```
-
 advanced-file-pipeline/
 │── generator/
 │    ├── Dockerfile
@@ -85,7 +84,6 @@ advanced-file-pipeline/
 │── task_instructions.md
 │── run.sh
 │── data/         <-- shared host folder
-
 ```
 
 Run the Pipeline
