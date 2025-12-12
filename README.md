@@ -71,6 +71,7 @@ Key Features
 
 Project Structure
 ```
+
 advanced-file-pipeline/
 │── generator/
 │    ├── Dockerfile
@@ -84,6 +85,7 @@ advanced-file-pipeline/
 │── task_instructions.md
 │── run.sh
 │── data/         <-- shared host folder
+
 ```
 
 Run the Pipeline
