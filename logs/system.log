@@ -1,0 +1,3 @@
+Jan 10 12:05:00 server systemd[1]: Started User Service.
+Jan 10 12:05:01 server systemd[1]: WARNING Low memory detected
+Jan 10 12:05:02 server systemd[1]: CRITICAL Kernel panic imminent

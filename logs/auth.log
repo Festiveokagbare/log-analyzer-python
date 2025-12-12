@@ -1,0 +1,3 @@
+Jan 10 12:00:01 server sshd[2201]: Failed password for invalid user root from 192.168.1.10 port 54022 ssh2
+Jan 10 12:00:02 server sshd[2201]: WARNING Authentication error
+Jan 10 12:00:03 server sshd[2201]: ERROR Connection closed
